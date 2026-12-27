@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for WaveTilt, a local browser audio equalizer.">
+<title>Privacy Policy | WaveTilt</title>
+<style>
+:root{color-scheme:light;--ink:#20211f;--muted:#62645e;--paper:#eeeee9;--sheet:#f7f7f1;--line:#b7b9af}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,sans-serif}main{width:min(780px,100%);margin:auto;padding:40px 24px 64px}header{font:800 1.55rem Consolas,ui-monospace,monospace;letter-spacing:-.06em;border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:28px}h1{font-size:clamp(2rem,4vw,2.7rem);line-height:1.1;letter-spacing:-.045em;margin:0 0 6px}h2{font-size:1.12rem;line-height:1.3;margin:32px 0 6px}p,ul{margin:8px 0 16px}.summary{background:var(--sheet);border:1px solid var(--ink);padding:18px 20px;box-shadow:3px 3px 0 var(--line);margin:24px 0}.meta{color:var(--muted);font-size:.875rem}a{color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}li{margin:5px 0}footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem}@media(max-width:500px){main{padding:24px 18px 40px}.summary{padding:14px}}
+</style>
+</head>
+<body><main>
+<header>WaveTilt</header>
+<h1>Privacy Policy</h1><p class="meta">Effective December 27, 2026 · WaveTilt browser extension, version 1.1.1</p>
+<div class="summary"><strong>Your audio stays on your device.</strong><p>WaveTilt is a browser tab equalizer. It processes only the audio of tabs you choose, and does not send audio, browsing history, or settings to the developer.</p></div>
+<h2>1. Information handled by the extension</h2>
+<p>When you choose to enable equalization, WaveTilt obtains the selected browser tab’s audio stream to apply filters, adjust gain, and display a live spectrum. It also handles the identifiers and available display titles of currently equalized tabs to show their status and enable you to stop processing. These are transient session details, not a browsing-history log.</p>
+<p>The extension saves equalizer parameters, master gain, custom presets, and the interface language locally in the browser. Audio is not stored as a recording.</p>
+<h2>2. How information is used</h2>
+<p>Audio is processed using the browser’s native Web Audio capabilities and returned directly to audio playback. Tab information is used exclusively to manage active processing sessions. Saved preferences are used to restore your settings and presets between sessions.</p>
+<h2>3. Permissions</h2>
+<ul><li><strong>activeTab:</strong> identifies the selected tab when the extension is invoked.</li><li><strong>tabCapture:</strong> obtains the selected tab’s audio for local processing.</li><li><strong>offscreen:</strong> keeps the local audio graph running when the popup is closed.</li><li><strong>storage:</strong> preserves equalizer preferences and custom presets locally.</li></ul>
+<h2>4. Sharing and security</h2>
+<p>WaveTilt does not request microphone access or system-wide audio. It does not record or upload audio, maintain a browsing-history database, use analytics or advertising trackers, or require an account. The extension does not transmit user data to developer-operated servers or share or sell it to third parties.</p>
+<p>The extension uses information received from Google APIs in accordance with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use/">Chrome Web Store User Data Policy, including the Limited Use requirements</a>.</p>
+<h2>5. Retention and control</h2>
+<p>You can stop processing a tab at any time using WaveTilt. Audio is processed in memory during the active session; active capture information is not retained as a historical log. Preferences and presets persist locally until changed or removed. You can delete saved presets within WaveTilt. Uninstalling the extension removes its local extension storage.</p>
+<h2>6. Questions and updates</h2>
+<p>For privacy questions or requests, use the developer contact or support feature on the WaveTilt Chrome Web Store listing. This policy will be updated if the extension’s data handling changes.</p>
+<p>This documentation page is hosted on GitHub Pages; GitHub’s <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> applies to its web hosting infrastructure.</p>
+<footer>WaveTilt · Local browser audio processing</footer>
+</main></body></html>
